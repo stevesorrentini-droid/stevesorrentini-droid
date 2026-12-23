@@ -1,21 +1,20 @@
-# Hi, I'm Steven
+# Hi, I'm Steven Sorrentini
 
-QA and test automation in Tampa Bay, Florida. Before QA I spent 10+ years running hospitality operations: owning P&Ls, writing SOPs and training teams to one standard. Now I build and test software for that same industry.
+**QA automation and hospitality technology.** I spent 10+ years running bars and restaurants. Now I build and test the software I wished we'd had.
 
-## What I've built
+### What I've built
+- **[Shakewise](https://github.com/stevesorrentini-droid/shakewise)**: beverage costing and inventory for bars. Tested in Chrome, Firefox and Safari on every push. [Live site](https://www.shakewise.app)
+- **[Searwise](https://github.com/stevesorrentini-droid/searwise)**: plate costing, inventory and allergen tracking for kitchens. 471 automated test runs. [Live site](https://www.searwise.app)
 
-- **[Shakewise](https://github.com/stevesorrentini-droid/shakewise)**: beverage costing and inventory for bars, live at [shakewise.app](https://www.shakewise.app). 1,400+ Playwright test runs in Chromium, Firefox and WebKit on every push, plus database rule tests and manual test plans with answer keys.
-- **[Searwise](https://github.com/stevesorrentini-droid/searwise)**: plate costing and kitchen inventory, the sister app to Shakewise, with unit and end-to-end tests in CI on every push.
+### Start here
+- [A pricing bug that turned 12,50 into $1,250](https://github.com/stevesorrentini-droid/shakewise/issues/11)
+- [Sign-in tokens that came back with the Back button](https://github.com/stevesorrentini-droid/shakewise/issues/12)
+- [How I test Shakewise](https://github.com/stevesorrentini-droid/shakewise#testing)
 
-## How I test
+### Tools
+Playwright, TypeScript, Next.js, PostgreSQL/Supabase, GitHub Actions, Stripe
 
-- Acceptance tests first, then build until they pass.
-- Known-answer checks on every money figure.
-- Mocked backends with `page.route`, page objects and fixtures, and phone screen sizes down to 320 px.
-- Every bug written up with steps, expected and actual, root cause, and the regression test that now guards it. [See the bug reports](https://github.com/stevesorrentini-droid/shakewise/issues?q=is%3Aissue+label%3Abug).
+### How I work
+I build with Claude Code. I decide what each feature and test must prove, then check the results before anything ships.
 
-## Tools
-
-Playwright · TypeScript · Next.js · Supabase · Postgres · GitHub Actions
-
-Open to QA Automation Engineer and SDET roles.
+**Open to:** QA automation, software implementation and product roles in hospitality tech. Remote or Tampa Bay. [LinkedIn](https://www.linkedin.com/in/steven-sorrentini/)
