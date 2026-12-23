@@ -16,6 +16,6 @@ QA and test automation in Tampa Bay, Florida. Before QA I spent 10+ years runnin
 
 ## Tools
 
-Playwright · TypeScript · Next.js · Supabase · Postgres · GitHub Actions · Java (studying in Cydeo's AI QA Engineer program)
+Playwright · TypeScript · Next.js · Supabase · Postgres · GitHub Actions
 
 Open to QA Automation Engineer and SDET roles.
