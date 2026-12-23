@@ -13,6 +13,8 @@ SaaS product builder and QA automation practitioner with 10+ years of hospitalit
 | **Shakewise** | Beverage costing, recipe pricing, inventory, batch scaling and multi-venue operations for bars. | [Live app](https://www.shakewise.app) · [Repository](https://github.com/stevesorrentini-droid/shakewise) · [Testing](https://github.com/stevesorrentini-droid/shakewise#testing) |
 | **Searwise** | Plate costing, recipe engineering, inventory and allergen workflows for commercial kitchens. | [Live app](https://www.searwise.app) · [Repository](https://github.com/stevesorrentini-droid/searwise) |
 
+**2,040 documented automated test runs across both products** (Shakewise: 1,517; Searwise: 523), as reported in the repository READMEs on December 23, 2026.
+
 ## Quality engineering — start here
 
 These are real issues and engineering decisions from the applications, not tutorial exercises.
