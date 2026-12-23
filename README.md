@@ -4,7 +4,7 @@
 
 ### What I've built
 - **[Shakewise](https://github.com/stevesorrentini-droid/shakewise)**: beverage costing and inventory for bars. Tested in Chrome, Firefox and Safari on every push. [Live site](https://www.shakewise.app)
-- **[Searwise](https://github.com/stevesorrentini-droid/searwise)**: plate costing, inventory and allergen tracking for kitchens. 471 automated test runs. [Live site](https://www.searwise.app)
+- **[Searwise](https://github.com/stevesorrentini-droid/searwise)**: plate costing, inventory and allergen tracking for kitchens. 500+ automated test runs on every push. [Live site](https://www.searwise.app)
 
 ### Start here
 - [A pricing bug that turned 12,50 into $1,250](https://github.com/stevesorrentini-droid/shakewise/issues/11)
