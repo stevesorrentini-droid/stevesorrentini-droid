@@ -9,7 +9,13 @@
 ### Start here
 - [A pricing bug that turned 12,50 into $1,250](https://github.com/stevesorrentini-droid/shakewise/issues/11)
 - [Sign-in tokens that came back with the Back button](https://github.com/stevesorrentini-droid/shakewise/issues/12)
-- [How I test Shakewise](https://github.com/stevesorrentini-droid/shakewise#testing)
+
+### How I test
+- Acceptance tests first, then build until they pass.
+- Known-answer checks on every money figure.
+- Page objects, mocked backends and phone screens down to 320 px.
+- Bugs written up with steps, root cause and the regression test that now guards them. [See the bug reports](https://github.com/stevesorrentini-droid/shakewise/issues?q=is%3Aissue+label%3Abug)
+- [Full testing approach for Shakewise](https://github.com/stevesorrentini-droid/shakewise#testing)
 
 ### Tools
 Playwright, TypeScript, Next.js, PostgreSQL/Supabase, GitHub Actions, Stripe
