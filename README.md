@@ -13,7 +13,7 @@ Tampa Bay, FL · [LinkedIn](https://www.linkedin.com/in/steven-sorrentini/) · [
 | **Shakewise** | Beverage costing, recipe pricing, inventory, batch scaling and multi-venue operations for bars. Live with paying customers. | [Live app](https://www.shakewise.app) · [Repository](https://github.com/stevesorrentini-droid/shakewise) · [Testing](https://github.com/stevesorrentini-droid/shakewise#testing) |
 | **Searwise** | Plate costing, recipe engineering, inventory and allergen workflows for commercial kitchens. | [Live app](https://www.searwise.app) · [Repository](https://github.com/stevesorrentini-droid/searwise) |
 
-**2,040 documented automated test runs across both products** (Shakewise: 1,517; Searwise: 523), as reported in the repository READMEs on December 23, 2026.
+**2,400+ automated test runs across both products** (Shakewise: 1,700+; Searwise: 700+), counted from the test suites on January 1, 2027.
 
 ## Quality engineering — start here
 
